@@ -18,6 +18,8 @@ A desintoxicação é um processo vital para quem deseja perder peso de forma sa
 2. Aceleração do Metabolismo
 Um dos principais benefícios do Lift Detox é sua capacidade de acelerar o metabolismo. Ingredientes termogênicos presentes na fórmula do suplemento aumentam a temperatura corporal, promovendo uma maior queima de calorias, mesmo em repouso.
 
+![botao-comprar-gif](https://github.com/user-attachments/assets/7ee5f9d3-166f-4775-ae7a-5e25fdb0eaab)
+
 3. Controle do Apetite
 O Lift Detox também possui ingredientes que ajudam a controlar o apetite, reduzindo a vontade de comer entre as refeições e diminuindo o consumo calórico diário.
 
